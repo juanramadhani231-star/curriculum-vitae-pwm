@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curriculum Vitae Juan Pria Ramadhani</title>
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        background-color: #e7e7e7;
+        color: #333;
+      }
+
+      section {
+        margin-bottom: 20px;
+      }
+
+      header {
+        background-color: #2563eb;
+        color: white;
+        text-align: center;
+        padding: 30px 10px;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: 2em;
+      }
+
+      header p {
+        margin: 5px 0 0;
+        font-size: 1em;
+      }
+      .Keahlian {
+        margin-bottom: 15px;
+      }
+
+      .Keahlian p {
+        margin: 0 0 5px;
+        font-weight: 600;
+      }
+
+      .bar {
+        background: #e5e7eb;
+        border-radius: 10px;
+        overflow: hidden;
+        height: 10px;
+      }
+
+      .level {
+        height: 10px;
+        background: #2563eb;
+        border-radius: 10px;
+        transition: width 0.6s ease;
+      }
+
+      .level.html {
+        width: 70%;
+      }
+
+      .level.css {
+        width: 60%;
+      }
+
+      .level.python {
+        width: 90%;
+      }
+
+      .level.linux {
+        width: 80%;
+      }
+
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 20px;
+        gap: 20px;
+      }
+
+      .profile {
+        flex: 1 1 250px;
+        max-width: 250px;
+        text-align: center;
+      }
+
+      .profile img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #2563eb;
+      }
+
+      .content {
+        flex: 2 1 500px;
+        max-width: 600px;
+        background: white;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      h2 {
+        color: #2563eb;
+        border-bottom: 2px solid #2563eb;
+        padding-bottom: 5px;
+      }
+
+      footer {
+        text-align: center;
+        background-color: #2563eb;
+        color: #fff;
+        padding: 12px;
+        font-size: 14px;
+        margin-top: 40px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.15);
+        border-radius: 8px 8px 0 0;
+        position: relative;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Juan Pria Ramadhani</h1>
+      <p>Informatika | Data Science | Programmer</p>
+    </header>
+
+    <div class="container">
+      <div class="profile">
+        <img
+          src="https://h.top4top.io/p_356901n1f1.jpg"
+          alt="Foto Profil Juan Pria Ramadhani"
+        />
+      </div>
+
+      <div class="content">
+        <section>
+          <h2>🧠 Tentang Saya</h2>
+          <p>
+            Saya adalah seorang mahasiswa baru jurusan Informatika yang memiliki
+            minat pada bidang keamanan data dan pengelolaan data. Serta dalam
+            pengembangan Kecerdasan Buatan (AI)
+          </p>
+        </section>
+
+        <section>
+          <h2>🎓 Pendidikan</h2>
+          <ul>
+            <li>
+              Universitas Teknologi Yogyakarta - S1 Informatika (2025 -
+              Sekarang)
+            </li>
+            <li>
+              SMK Tamtama 1 Sidareja - Teknik Komputer dan Jaringan (2022-2025)
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>💼 Pengalaman</h2>
+          <ul>
+            <li>Praktik Kerja Lapangan di PT. Pindad Bandung (2024)</li>
+            <li>
+              Mini Project membuat mesin hitung temperatur sederhana(2025)
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>🛠️ Keahlian</h2>
+          <div class="Keahlian">
+            <p>HTML</p>
+            <div class="bar"><div class="level html"></div></div>
+          </div>
+          <div class="Keahlian">
+            <p>CSS</p>
+            <div class="bar"><div class="level css"></div></div>
+          </div>
+          <div class="Keahlian">
+            <p>Python</p>
+            <div class="bar"><div class="level python"></div></div>
+          </div>
+          <div class="Keahlian">
+            <p>Linux</p>
+            <div class="bar"><div class="level linux"></div></div>
+          </div>
+        </section>
+
+        <section>
+          <h2></h2>
+          <p>📧Email: juanpriaramadhani@gmail.com</p>
+          <p>☎️Telepon: +62 858 6870 4091</p>
+        </section>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 Juan Pria Ramadhani</p>
+    </footer>
+  </body>
+</html>
